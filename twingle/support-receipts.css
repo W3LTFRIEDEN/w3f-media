@@ -1,0 +1,13 @@
+@import url("https://cdn.jsdelivr.net/gh/W3LTFRIEDEN/w3f-media@847f09bacb2f688ec56563e561969f1b07435878/twingle/spendenbutton.css");
+
+/* A4: The support page supplies the heading above each embedded amount form. */
+/* biome-ignore lint/correctness/noUnknownTypeSelector: Twingle renders amount and headline as Angular elements. */
+donation-app > .start.widget.widget-header:has(+ .start.widget amount) > headline {
+  display: none;
+}
+
+/* biome-ignore lint/correctness/noUnknownTypeSelector: Twingle renders amount as an Angular element. */
+donation-app > .start.widget.widget-header:has(+ .start.widget amount) {
+  padding-block: 0;
+  margin-block-end: 0;
+}
