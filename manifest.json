@@ -20,7 +20,7 @@
       },
       {
         "title": { "de": "Ethik-Charta", "en": "Ethics charter" },
-        "description": { "de": "Lies, welche Werte und Grundsätze unsere Missionen und unser gemeinsames Handeln leiten.\nVersion 2.2 · Entwurf", "en": "Read about the values and principles that guide our missions and the way we act together.\nVersion 2.2 · Draft" },
+        "description": { "de": "Lies, welche Werte und Grundsätze unsere Missionen und unser gemeinsames Handeln leiten.\nVersion 2.2", "en": "Read about the values and principles that guide our missions and the way we act together.\nVersion 2.2" },
         "files": [
           { "name": "w3ltfrieden-ethik-charta-de.pdf", "label": { "de": "Deutsch", "en": "Deutsch" } },
           { "name": "w3ltfrieden-ethics-charter-en.pdf", "label": { "de": "English", "en": "English" } }
@@ -45,14 +45,23 @@
     ],
     "press": [
       {
-        "title": { "de": "Pressemitteilung: TV-Spot und Spenden", "en": "Press release: TV spot and donations" },
-        "description": { "de": "Erfahre mehr über unseren neuen TV-Spot, die geplante Kampagne und die Spenden für die Entwicklung der Plattform.\nVeröffentlichung: 13. Oktober 2026", "en": "Learn about our new TV spot, the planned campaign and the donations supporting the platform's development.\nRelease date: October 13, 2026" },
+        "title": { "de": "Faktenblatt", "en": "Fact sheet" },
+        "description": { "de": "Die wichtigsten Fakten zu W3ltfrieden, dem Verein und der Plattform auf einen Blick.", "en": "Key facts about W3ltfrieden, the association and the platform at a glance." },
         "files": [
-          { "name": "w3ltfrieden-pressemitteilung-2026-10-13-de.pdf", "label": { "de": "Deutsch", "en": "Deutsch" } }
+          { "name": "w3ltfrieden-faktenblatt-de.pdf", "label": { "de": "Deutsch", "en": "Deutsch" } },
+          { "name": "w3ltfrieden-factsheet-en.pdf", "label": { "de": "English", "en": "English" } }
         ]
       },
       {
-        "title": { "de": "Pressemitteilung zum Public-Beta-Launch", "en": "Public beta launch press release" },
+        "title": { "de": "PM, Dezember 2026 - Digitale Infrastruktur für Frieden", "en": "Press release, December 2026 - Digital infrastructure for peace" },
+        "description": { "de": "Erfahre, wie W3ltfrieden Friedensinitiativen vernetzt und Menschen für gemeinsame Friedensarbeit zusammenbringt.\nVeröffentlichung: Dezember 2026", "en": "Learn how W3ltfrieden connects peace initiatives and brings people together for shared peacebuilding.\nRelease date: December 2026" },
+        "files": [
+          { "name": "w3ltfrieden-pressemitteilung-2026-12-de.pdf", "label": { "de": "Deutsch", "en": "Deutsch" } },
+          { "name": "w3ltfrieden-press-release-2026-12-en.pdf", "label": { "de": "English", "en": "English" } }
+        ]
+      },
+      {
+        "title": { "de": "PM, September 2026 - Public Beta Launch", "en": "Press release, September 2026 - Public Beta Launch" },
         "description": { "de": "Hier findest du die wichtigsten Informationen zum Start der öffentlichen Testphase.\nVeröffentlichung: 24. September 2026", "en": "Find the key information about the launch of the public beta.\nRelease date: September 24, 2026" },
         "files": [
           { "name": "w3ltfrieden-pressemitteilung-de.pdf", "label": { "de": "Deutsch", "en": "Deutsch" } },
@@ -60,7 +69,7 @@
         ]
       },
       {
-        "title": { "de": "Pressemitteilung zur Vereinsgründung", "en": "Press release: association founded" },
+        "title": { "de": "PM, August 2026 - Vereinsgründung", "en": "Press release, August 2026 - Association founded" },
         "description": { "de": "Erfahre, warum der Verein gegründet wurde und welche Ziele er verfolgt.\nVeröffentlichung: 24. August 2026", "en": "Learn why the association was founded and what it aims to achieve.\nRelease date: August 24, 2026" },
         "files": [
           { "name": "w3ltfrieden-pressemitteilung-vereinsgruendung-de.pdf", "label": { "de": "Deutsch", "en": "Deutsch" } },
